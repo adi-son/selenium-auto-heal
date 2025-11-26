@@ -1,0 +1,9 @@
+base_url: "https://www.saucedemo.com/"
+api_url: "https://reqres.in/api"
+
+healing:
+  enabled: true
+  auto_update_locators: false
+  auto_apply_to_pom: false
+  retry_count: 2
+  confidence_threshold: 0.7

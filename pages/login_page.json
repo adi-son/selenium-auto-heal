@@ -1,0 +1,18 @@
+{
+    "username_field": {
+        "selector": "#user-name",
+        "description": "The username input field"
+    },
+    "password_field": {
+        "selector": "#password",
+        "description": "The password input field"
+    },
+    "login_button": {
+        "selector": "#login-button",
+        "description": "The login button"
+    },
+    "error_message": {
+        "selector": "h3[data-test='error']",
+        "description": "The error message container"
+    }
+}

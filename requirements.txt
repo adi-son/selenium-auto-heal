@@ -1,0 +1,9 @@
+seleniumbase
+pytest
+pytest-html
+requests
+pyyaml
+beautifulsoup4
+lxml
+thefuzz[speed]
+jsonschema
